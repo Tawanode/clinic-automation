@@ -1,0 +1,19 @@
+# node
+node_modules/
+npm-debug.log
+.env
+.env.local
+.DS_Store
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# logs
+logs/
+*.log
+
+# frontend / vite
+/.vite
